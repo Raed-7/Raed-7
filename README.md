@@ -1,7 +1,5 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img alt="Raed Alshammari, AI engineer working on NLP and retrieval in English and Arabic" src="assets/header-light.svg" width="100%">
-</picture>
+<img alt="Raed Alshammari, AI engineer working on NLP and retrieval in English and Arabic" src="assets/header-dark.svg#gh-dark-mode-only" width="100%">
+<img alt="Raed Alshammari, AI engineer working on NLP and retrieval in English and Arabic" src="assets/header-light.svg#gh-light-mode-only" width="100%">
 
 I build language systems that work in both English and Arabic, and I measure whether they're right before I call them done.
 
