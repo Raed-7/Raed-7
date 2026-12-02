@@ -1,4 +1,4 @@
-<img alt="Raed Alshammari, AI engineer working on NLP and retrieval in English and Arabic" src="assets/header.svg" width="100%">
+<img alt="Raed Alshammari, AI engineer working on NLP, deep learning, computer vision and robotics" src="assets/header.svg" width="100%">
 
 I build language systems that work in both English and Arabic, and I measure whether they're right before I call them done.
 
