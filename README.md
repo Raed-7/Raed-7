@@ -25,4 +25,4 @@ Python · PyTorch · Hugging Face · scikit-learn · ChromaDB · FastAPI · Reac
 
 <br>
 
-[LinkedIn](https://www.linkedin.com/in/raed-alshammari-44b78325a) · [GitHub](https://github.com/Raed-7)
+[LinkedIn](https://www.linkedin.com/in/raed-alshammari-44b78325a) · [Website](https://raed-7.github.io/Portfolio/)
