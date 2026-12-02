@@ -1,8 +1,8 @@
-<img alt="Raed Alshammari, AI engineer working on NLP and retrieval in English and Arabic" src="assets/header-dark.svg" width="100%">
+<img alt="Raed Alshammari, AI engineer working on NLP and retrieval in English and Arabic" src="assets/header.svg" width="100%">
 
 I build language systems that work in both English and Arabic, and I measure whether they're right before I call them done.
 
-Computer Science with AI graduate, University of Leeds (First Class dissertation). Based in Riyadh.
+Computer Science with AI graduate, University of Leeds (First Class dissertation).
 
 ### Selected work
 
